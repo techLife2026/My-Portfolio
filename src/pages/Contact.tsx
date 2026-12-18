@@ -30,13 +30,13 @@ const Contact = () => {
               <div>
                 <a
                   className=" flex flex-col items-start"
-                  href="https://wa.me/09043926612"
+                  href="https://wa.me/08061540653"
                 >
                   <p className="text-xl lg:text-2xl font-semibold text-purple-600 ">
                     Whatsapp
                   </p>
                   <p className="max-w-[20ch] font-normal text-sm lg:text-lg  hover:text-purple-400">
-                    Fastest way to reach me (09043926612)
+                    Fastest way to reach me (08061540653)
                   </p>
                 </a>
               </div>
@@ -153,12 +153,15 @@ const Contact = () => {
                   placeholder="Message ..."
                 ></textarea>
               </div>
-              <a className="w-full" href="https://wa.me/09043926612">
-                <button className=" w-full cursor-pointer hover:bg-purple-600 hover:transition-all duration-300 rounded-lg py-3 px-6 border border-solid text-purple-600 hover:text-white border-white font-semibold text-xl md:text-2xl  ">
-                  {" "}
-                  Send enquiry{" "}
-                </button>
-              </a>
+              <a
+  className="w-full"
+  href={`mailto:danilolasakaismail@gmail.com?subject=${encodeURIComponent("Website Enquiry")}&body=${encodeURIComponent("Hello Damilola,\n\nI would like to make an enquiry about your services.\n\nMy Name:\nMy Email:\nProject Description:\n")}`}
+>
+  <button className=" w-full cursor-pointer hover:bg-purple-600 hover:transition-all duration-300 rounded-lg py-3 px-6 border border-solid text-purple-600 hover:text-white border-white font-semibold text-xl md:text-2xl">
+    Send enquiry
+  </button>
+</a>
+            
             </div>
           </div>
         </div>
